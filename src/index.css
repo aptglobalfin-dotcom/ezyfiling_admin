@@ -1,0 +1,291 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer utilities {
+  .hide-ie-eye::-ms-reveal,
+  .hide-ie-eye::-ms-clear {
+    display: none;
+  }
+}
+
+
+* {
+  scrollbar-width: thin; /* For Firefox */
+  scrollbar-color: #cdcdcc #ffffff00; /* Thumb and track colors for Firefox */
+}
+
+/* Custom scrollbar styles for WebKit browsers (Chrome, Edge, Safari) */
+*::-webkit-scrollbar {
+  width: 5px;
+  border-radius: 10px; /* Height of the horizontal scrollbar */
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 30px;
+}
+
+*::-webkit-scrollbar-track {
+  background-color: transparent;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Poppins", "Segoe UI",
+    "Roboto", "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+    "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+    monospace;
+}
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 12px; /* Width of the scrollbar */
+  height: 12px; /* Height for horizontal scrollbar */
+}
+
+::-webkit-scrollbar-track {
+  background: #f6f6ff; /* Background color of the scrollbar track */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #3e3ef7; /* Color of the scrollbar thumb */
+  border-radius: 6px; /* Rounded corners for the thumb */
+  border: 3px solid #f6f6ff; /* Space around the thumb */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #6f6ff7; /* Darker color on hover */
+}
+
+::-webkit-scrollbar-thumb:active {
+  background-color: #555; /* Even darker color when clicked */
+}
+
+/* For Firefox */
+* {
+  scrollbar-width: thin; /* Makes the scrollbar thinner */
+  scrollbar-color: #3e3ef7 #f6f6ff; /* Thumb color and track color */
+}
+
+.ant-menu-item-selected {
+  background-color: #f6f6ff !important;
+  /* color: blue !important; */
+}
+
+.ant-menu-item:hover {
+  background-color: #f6f6ff !important;
+}
+
+.ant-table-thead > tr > th {
+  background-color: transparent !important; /* Removes background color */
+}
+
+/* Custom Tabs Styling */
+
+/* Non-active tabs */
+.custom-tabs .ant-tabs-tab {
+  color: #555;
+  padding: 8px 16px;
+  transition: all 0.3s ease;
+}
+.ant-tabs .ant-tabs-tab + .ant-tabs-tab {
+  margin: 0 0 0 0;
+}
+
+/* Active Tab */
+.custom-tabs .ant-tabs-tab-active {
+  color: #3e3ef7;
+  /* Text color for active tab */
+  background-color: #f6f6ff;
+  /* Background color for active tab */
+  border-radius: 4px;
+  /* Optional: To add rounded corners */
+  font-weight: 400;
+  /* Optional: Bold text for active tab */
+  font-size: 14px;
+  padding: 8px 16px;
+}
+
+/* Hover Effect */
+.custom-tabs .ant-tabs-tab:hover {
+  color: #3e3ef7;
+  /* Hover text color */
+  background-color: #f6f6ff;
+  /* Hover background color */
+}
+
+.ant-drawer-close {
+  right: 16px !important;
+  /* Adjust this value for your preference */
+  top: 16px !important;
+  position: absolute !important;
+}
+
+.custom-steps .ant-steps-item {
+  border-radius: 0; /* Make the steps square */
+  padding: 5px;
+}
+
+.custom-steps .ant-steps-item-process .ant-steps-item-icon {
+  background-color: blue !important; /* Current step */
+  border-radius: 0 !important; /* Square icon */
+}
+
+.custom-steps .ant-steps-item-finish .ant-steps-item-icon {
+  background-color: green !important; /* Completed step */
+  border-radius: 0 !important; /* Square icon */
+}
+
+.custom-steps .ant-steps-item-icon {
+  border-radius: 0 !important; /* Make all icons square */
+  color: #fff !important; /* Text color */
+}
+
+.custom-steps .ant-steps-item-title {
+  color: #000; /* Default title color */
+}
+
+.custom-dropdown .dropdown-item {
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  /* margin: 5px 0; */
+  /* background-color: #f7f9fc; */
+}
+
+.custom-dropdown .designation {
+  font-size: 12px;
+  color: #6f6ff7;
+  padding: 2px;
+  border: 1px solid #c6c6f7;
+  background-color: #f6f6ff;
+  font-weight: 400;
+  width: fit-content;
+  border-radius: 4px;
+}
+
+.custom-dropdown .name {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom: 3px;
+}
+
+.custom-dropdown .details {
+  font-size: 12px;
+  font-weight: 400;
+  color: #898384;
+}
+
+.ant-upload-wrapper.ant-upload-picture-card-wrapper
+  .ant-upload.ant-upload-select {
+  border: none;
+  background-color: white;
+}
+
+.ant-steps .ant-steps-item-icon {
+  border-radius: 10px;
+}
+
+.ant-steps .ant-steps-item-process .ant-steps-item-icon {
+  background-color: #3e3ef7;
+  border-color: #3e3ef7;
+  border-radius: 10px;
+}
+
+.ant-steps
+  .ant-steps-item-process
+  > .ant-steps-item-container
+  > .ant-steps-item-content
+  > .ant-steps-item-title {
+  font-size: 14px;
+}
+
+.ant-steps.ant-steps-horizontal:not(.ant-steps-label-vertical)
+  .ant-steps-item:last-child
+  .ant-steps-item-title {
+  font-size: 14px;
+}
+
+.ant-steps .ant-steps-item-finish .ant-steps-item-icon {
+  background-color: #357f2f;
+}
+
+.ant-form-vertical
+  .ant-form-item:not(.ant-form-item-horizontal)
+  .ant-form-item-label
+  > label {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.ant-menu-light.ant-menu-horizontal > .ant-menu-item {
+  padding: 1px 16px !important;
+  font-size: 14px;
+}
+.ant-menu-light.ant-menu-horizontal > .ant-menu-item-selected {
+  border-top-right-radius: 8px;
+  border-top-left-radius: 8px;
+}
+.ant-tag.ant-tag-has-color {
+  color: #000;
+  border: 1px solid #c6c6f7;
+  border-radius: 20px;
+  padding: 6px 12px;
+}
+.ant-tag.ant-tag-has-color .anticon-close {
+  color: black;
+}
+
+.ant-avatar.ant-avatar-square {
+  color: #6f6ff7;
+  background-color: #c6c6f7;
+}
+
+.ant-steps-item-tail::after {
+  border: 1.5px solid #f2f2f2 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  margin-bottom: 100px !important; /* Increase this value for a thicker tail */
+}
+
+/* Remove the gap between steps by setting margin-bottom to 0 */
+.ant-steps-item {
+  margin-bottom: 0 !important;
+}
+
+/* Optionally adjust the line height of the item content for a tighter fit */
+.ant-steps-item-content {
+  line-height: 1.2 !important; /* Tighter line height to reduce space */
+}
+
+/* Optionally remove padding inside each step if necessary */
+.ant-steps-item-icon {
+  padding: 0 !important;
+}
+
+.ant-tabs-tab {
+  margin-right: 25px;
+}
+
+
+/* Remove arrows in Chrome, Safari, and Edge */
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Remove arrows in Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+
+input[type="number"] {
+  -webkit-appearance: none; /* Remove the default input styles */
+  appearance: none; /* Remove the default input styles */
+}

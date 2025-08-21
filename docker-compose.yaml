@@ -1,0 +1,11 @@
+version: '3.4'
+ services:
+     apt-web:
+         image: apt-admin
+         build:
+             context: .
+             dockerfile: ./Dockerfile
+         container_name: apt-admin
+         restart: always
+         ports:
+             - 3445:3000

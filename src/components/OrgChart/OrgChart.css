@@ -1,0 +1,81 @@
+.initechNode {
+  border: solid 1px gainsboro;
+  border-radius: 10px;
+  padding: 5px;
+  width: 100px;
+  display: inline-block;
+  background: white; /* Ensure a background for the node */
+  text-align: center; /* Align text in the center */
+}
+
+#initechOrgChart {
+  background-image: url("../../assets/icons/orgTreeBg.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: repeat;
+}
+
+/* Styling the vertical connector with rounded edges */
+#initechOrgChart .orgNodeChildGroup .nodeGroupLineVerticalMiddle {
+  border-right: solid 2px #3d3df7;
+}
+
+/* Styling the top horizontal connector */
+#initechOrgChart .nodeLineBorderTop {
+  border-top: solid 2px #3d3df7;
+}
+
+.nodeLineCell {
+  border-radius: 30px !important;
+}
+
+/* Ensure avatar remains circular */
+.avatar {
+  vertical-align: middle;
+  width: 35px;
+  height: 35px;
+  border-radius: 50% !important;
+  margin: auto;
+}
+
+/* Tooltip styling for additional information */
+.tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 120px;
+  font-size: 12px;
+  background-color: #555;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 5px 0;
+  position: absolute;
+  z-index: 1;
+  top: 95%;
+  left: 50%;
+  margin-left: -60px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* Adjust the node margins */
+.orgchart-node {
+  margin-top: 20px; /* Add space between the card and the connecting line */
+  border: 1px solid #e0e0e0; /* Add a border for visibility */
+  border-radius: 10px; /* Smooth corners for the node box */
+}
+
+/* Add smooth transitions for any hover effects */
+.orgchart-node:hover {
+  transform: scale(1.05); /* Slightly enlarge on hover */
+  transition: transform 0.3s ease;
+}
